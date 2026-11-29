@@ -8,8 +8,6 @@ TempCheck is a weather app made by RabSoft. We built it to collect as little as 
 
 **Location.** If you allow it, TempCheck uses your device's approximate location to show the weather where you are. Your location is sent to Apple's WeatherKit service only to get the forecast. TempCheck does not store your location on any server, and does not share it with anyone else.
 
-**Weather news.** To show local weather headlines, TempCheck sends the name of the city or country you're viewing (for example "Manila weather") to Google News. It does not send your exact location or any information about you. Articles open in Safari inside the app and are subject to each publisher's own privacy policy.
-
 **Widgets.** If you allow it, TempCheck's widgets use your device's approximate location to show the weather where you are. The app and its widgets share your saved cities, unit setting, last location name and latest forecast through storage on your device only. Nothing is sent to us.
 
 **Saved cities.** Cities you add are stored only on your device. Deleting the app deletes them.

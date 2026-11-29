@@ -1,6 +1,6 @@
 # TempCheck Support
 
-TempCheck is a weather app for iPhone and iPad with forecasts, severe weather alerts, local weather news, "What to Wear" tips, and Home Screen and Lock Screen widgets.
+TempCheck is a weather app for iPhone and iPad with forecasts, severe weather alerts, "What to Wear" tips, and Home Screen and Lock Screen widgets.
 
 ## Contact
 
@@ -22,9 +22,6 @@ Tap the list button at the bottom right, then the gear icon, and pick your units
 
 **Which languages does TempCheck support?**
 English, French and Filipino. TempCheck follows your device language. You can also change it in Settings → Apps → TempCheck → Language.
-
-**Where do the headlines come from?**
-The Weather News card shows recent headlines from Google News. TempCheck isn't affiliated with these publishers.
 
 ## Privacy
 
