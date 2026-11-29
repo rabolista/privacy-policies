@@ -4,3 +4,4 @@ Apps by Robert Allan Bolista
 
 - [Discover Toronto](discover-toronto/)
 - [Your Life Timer](your-life-timer/)
+- [TempCheck](tempcheck/) · [Support](tempcheck/support/)
