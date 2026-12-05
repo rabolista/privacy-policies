@@ -7,3 +7,4 @@ Apps by Robert Allan Bolista
 - [TempCheck](tempcheck/) · [Support](tempcheck/support/)
 - [Kiddie Xylophone](kiddie-xylophone/) · [Support](kiddie-xylophone/support/)
 - [NoteChord](notechord/) · [Support](notechord/support/)
+- [Bonjola](bonjola/) · [Support](bonjola/support/)
