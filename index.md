@@ -6,3 +6,4 @@ Apps by Robert Allan Bolista
 - [Your Life Timer](your-life-timer/)
 - [TempCheck](tempcheck/) · [Support](tempcheck/support/)
 - [Kiddie Xylophone](kiddie-xylophone/) · [Support](kiddie-xylophone/support/)
+- [NoteChord](notechord/) · [Support](notechord/support/)
