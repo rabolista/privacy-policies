@@ -8,3 +8,4 @@ Apps by Robert Allan Bolista
 - [Kiddie Xylophone](kiddie-xylophone/) · [Support](kiddie-xylophone/support/)
 - [NoteChord](notechord/) · [Support](notechord/support/)
 - [Bonjola](bonjola/) · [Support](bonjola/support/)
+- [Annikon](annikon/) · [Support](annikon/support/)

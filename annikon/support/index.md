@@ -1,0 +1,46 @@
+# Annikon Support
+
+Annikon teaches Korean, Mandarin Chinese, Cantonese and Japanese, from your first hello to advanced conversation. Each course has five levels (A1 to C1) with lessons, pronunciation audio, speaking practice and review.
+
+## Contact
+
+Questions, problems, or ideas? Email **[rabolista@gmail.com](mailto:rabolista@gmail.com)**. Please include your iPhone or iPad model and iOS version.
+
+## Common questions
+
+**What's the difference between Mandarin and Cantonese?**
+They're both Chinese, and they share most written characters, but they sound very different. The Mandarin course teaches standard Mainland Chinese with simplified characters and pinyin. The Cantonese course teaches Hong Kong Cantonese with traditional characters and Jyutping.
+
+**Is Annikon really free?**
+Yes. Every course, level and lesson is free forever. Now and then the app may ask whether you'd like to support the developer with an optional one-time purchase. It doesn't unlock anything, and you can tap **Don't ask again** to stop the question. You can also support the app any time from the Profile tab.
+
+**I supported Annikon on another device. Will it ask me again?**
+In the Profile tab, tap **Support Annikon**, then **Restore purchase**, signed in with the same Apple Account. The app will remember you're a supporter and stop asking.
+
+**Can I learn more than one course?**
+Yes. Switch courses with the flag button at the top of the Learn tab. Each course keeps its own progress.
+
+**I can't read Hangul, kana or Chinese characters yet. Can I still start?**
+Yes. Every word shows its romanization (romanized Korean, pinyin, Jyutping or rōmaji), and typed answers accept romanization too. Once you can read the script, you can turn romanization off in the Profile tab. The Sounds tab explains each writing system.
+
+**I already know some of the language. Can I skip ahead?**
+Yes. In the Profile tab, turn on **Unlock all lessons** to start at any level.
+
+**The speaking exercise doesn't hear me.**
+Make sure Annikon has access to the microphone and speech recognition in iPhone **Settings › Apps › Annikon**. Speak clearly after tapping **Tap to speak**, then tap again to finish. If you can't speak right now, tap **Can't speak now** to skip it. You can also turn speaking exercises off in the Profile tab.
+
+**I can't hear any audio.**
+Turn up the volume with the side buttons and check that Silent Mode is off. If headphones or a speaker are connected, check that they're on.
+
+**The voice sounds robotic. Can it sound more natural?**
+Yes. Download an Enhanced or Premium voice for Korean, Chinese (China mainland), Chinese (Hong Kong) or Japanese in iPhone **Settings › Accessibility › Spoken Content › Voices**. Annikon uses the best voice installed. You can also change the speaking speed in the Profile tab.
+
+**Can I use dark mode?**
+Yes. In the Profile tab, choose System, Light or Dark under **Appearance**.
+
+**Can I use it on iPad or an unfolded iPhone?**
+Yes. On wider screens, lessons show English on one side and the translation on the other.
+
+## Privacy
+
+Annikon has no accounts, ads or tracking, and collects no data. Your progress stays on your device. The optional support purchase is handled by Apple. Read the [privacy policy](../).
