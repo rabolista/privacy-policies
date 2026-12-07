@@ -11,3 +11,4 @@ Apps by Robert Allan Bolista
 - [Annikon](annikon/) · [Support](annikon/support/)
 - [Global Climate News](global-climate-news/)
 - [Inspirun](inspirun/)
+- [Biblia Atbp](biblia-atbp/)
