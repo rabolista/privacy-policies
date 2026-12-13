@@ -12,3 +12,4 @@ Apps by Robert Allan Bolista
 - [Global Climate News](global-climate-news/)
 - [Inspirun](inspirun/)
 - [Biblia Atbp](biblia-atbp/)
+- [Shalamba](shalamba/) · [Support](shalamba/support/)
