@@ -13,3 +13,5 @@ Apps by Robert Allan Bolista
 - [Inspirun](inspirun/)
 - [Biblia Atbp](biblia-atbp/)
 - [Shalamba](shalamba/) · [Support](shalamba/support/)
+
+- [Versekeep](versekeep/) · [Support](versekeep/support/)
