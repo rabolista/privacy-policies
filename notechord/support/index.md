@@ -4,7 +4,7 @@ NoteChord teaches you to read music. Every note is shown on the staff, as a lett
 
 ## Contact
 
-Questions, problems, or ideas? Email **[rabolista@gmail.com](mailto:rabolista@gmail.com)**. Please include your iPhone or iPad model and iOS version.
+Questions, problems, or ideas? Email **[rabolista@gmail.com](mailto:rabolista@gmail.com)**. Please include your device model and iOS or Android version.
 
 ## Common questions
 
@@ -15,13 +15,13 @@ Beginner lessons, songs, chords and quizzes are always free. Start the free 30-d
 No. The trial costs nothing and never turns into a payment. When it ends, Intermediate and Advanced content simply locks until you choose to unlock it.
 
 **I bought the unlock on another device. How do I get it back?**
-Open the unlock screen (the banner on the Learn tab) and tap **Restore purchases**, signed in with the same Apple Account.
+Open the unlock screen (the banner on the Learn tab) and tap **Restore purchases**, signed in with the same Apple Account (on iOS) or Google Account (on Android).
 
-**I have an offer code.**
-Open the unlock screen and tap **Redeem code**, or redeem it in the App Store app under your account.
+**I have an offer or promo code.**
+Open the unlock screen and tap **Redeem code**, or redeem it in the App Store or Google Play Store under your account.
 
 **I can't hear any sound.**
-Turn up the volume with the side buttons and check that the ring/silent switch isn't muting the phone. If headphones or a speaker are connected, check that they're on.
+Turn up the media volume with the side buttons and (on iPhone) check that the ring/silent switch isn't muting the phone. If headphones or a speaker are connected, check that they're on.
 
 **Can I change the instrument?**
 Yes. Use the instrument button at the top right, or the Sounds tab, to choose Piano, Guitar, Violin, Flute, Organ or Music Box.
@@ -31,4 +31,4 @@ Yes. Tap the appearance button at the top right to choose Light, Dark or Match S
 
 ## Privacy
 
-NoteChord has no accounts, ads or tracking, and collects no data. Purchases are handled by Apple. Read the [privacy policy](../).
+NoteChord has no accounts, ads or tracking, and collects no data. Purchases are handled by Apple (iOS) or Google Play (Android). Read the [privacy policy](../).
