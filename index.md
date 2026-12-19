@@ -15,3 +15,4 @@ Apps by Robert Allan Bolista
 - [Shalamba](shalamba/) · [Support](shalamba/support/)
 
 - [Versekeep](versekeep/) · [Support](versekeep/support/)
+- [Readyfaith](readyfaith/) · [Support](readyfaith/support/)
