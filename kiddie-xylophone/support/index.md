@@ -25,4 +25,4 @@ Yes. Choose Xylophone, Marimba, Bells or Music Box at the top of the Play tab or
 
 ## Privacy
 
-Kiddie Xylophone has no accounts, ads, tracking or in-app purchases, and collects no data. Read the [privacy policy](../).
+The iPhone and iPad app has no accounts, ads, tracking or in-app purchases, and collects no data. Read the [privacy policy](../) for details about both iPhone and iPad and Android.
